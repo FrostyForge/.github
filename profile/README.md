@@ -15,6 +15,6 @@ In the context of modding, that means helping others learn the skills to make th
 
 Looking to set up Frosty for the first time? Check out our quickstart wizard [here](https://frostyforge.github.io/FrostyEditorConfigurator).
 
-Already a modder? Check out our [list of repositories](https://github.com/orgs/FrostyForge/repositories) and see if there's one you don't have.
+Already a modder? Check out our [list of repositories](https://github.com/orgs/FrostyForge/repositories) and see if there's a plugin you don't already have.
 
 Have a question or request? [Create a discussion post](https://github.com/FrostyForge/.github/discussions) in our meta repo or reach out to one of our members on Discord.
